@@ -3,7 +3,7 @@
   place-items: center;
   min-height: 5rem;
   text-decoration: none;
-  transition: opacity .3s linear;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
 }
 
 .resources__logo img {
@@ -13,5 +13,8 @@
 }
 
 .resources__logo:hover {
-  opacity: 0.6;
+  border-color: #247d59;
+  background-color: #f4f9f1;
+  box-shadow: 0 0 0 3px var(--lime), 0 12px 24px rgba(16, 45, 36, 0.1);
+  transform: translateY(-3px);
 }
