@@ -1,5 +1,11 @@
 @import url('normalize.css');
 @import url('fonts.css');
+@import url('../blocks/resources/__logo-zone/resources__logo-zone.css');
+@import url('../blocks/resources/__logo/resources__logo.css');
+
+html {
+  scroll-behavior: smooth;
+}
 
 :root {
   color-scheme: light;
@@ -67,7 +73,10 @@ a { color: inherit; text-underline-offset: .25em; }
 }
 
 .header__bar, .footer__columns { justify-content: space-between; }
-.header__bar { padding-block: 1rem; border-bottom: 1px solid #547067; }
+.header__bar {
+  padding-block: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
 .header__brand { font-weight: 700; text-decoration: none; }
 .header__nav a, .footer a { padding-block: .55rem; }
 .header__nav a { text-decoration: none; }
@@ -113,9 +122,13 @@ a { color: inherit; text-underline-offset: .25em; }
   color: var(--forest);
   font-weight: 700;
   text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
 }
 
-.button:hover { background: #edffb0; }
+.button:hover {
+  background: #edffb0;
+  transform: translateY(-2px);
+}
 
 .header__main-illustration {
   width: 100%;
@@ -124,6 +137,8 @@ a { color: inherit; text-underline-offset: .25em; }
   object-fit: cover;
   border-radius: 1.25rem;
   background: #254d38;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
 }
 
 .content { padding-block: var(--section-space); }
@@ -213,18 +228,6 @@ a { color: inherit; text-underline-offset: .25em; }
 .section-subtitle_theme_dark, .table__text_theme_dark { color: #e1ece3; }
 .table__cell_theme_dark { background: #1a3b30; border-color: #547067; }
 .principle-number { display: block; margin-bottom: .45rem; color: var(--lime); font-weight: 700; }
-
-.resources__logo-zone {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
-  gap: .9rem;
-}
-
-.resources__logo { display: grid; place-items: center; min-height: 5rem; }
-.resources__logo img { width: 9rem; height: 2rem; object-fit: contain; }
-.resources__logo:hover {
-  color: #111827; /* затемнение при наведении */
-}
 
 .footer__columns { padding-block: 2rem; }
 .footer .logo { width: 9rem; }

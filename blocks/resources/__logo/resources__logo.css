@@ -1,9 +1,15 @@
 .resources__logo {
-  height: 38px;
-  width: 270px;
-  display: flex;
-  justify-content: center;
+  display: grid;
+  place-items: center;
+  min-height: 5rem;
+  text-decoration: none;
   transition: opacity .3s linear;
+}
+
+.resources__logo img {
+  width: 9rem;
+  height: 2rem;
+  object-fit: contain;
 }
 
 .resources__logo:hover {
