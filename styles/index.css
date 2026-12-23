@@ -77,7 +77,15 @@ a { color: inherit; text-underline-offset: .25em; }
   padding-block: 1rem;
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
-.header__brand { font-weight: 700; text-decoration: none; }
+.header__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
 .header__nav a, .footer a { padding-block: .55rem; }
 .header__nav a { text-decoration: none; }
 .header__nav a:hover, .footer a:hover { color: var(--lime); }
