@@ -92,10 +92,16 @@ a { color: inherit; text-underline-offset: .25em; }
 
 .header__hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
-  align-items: center;
-  gap: clamp(1.5rem, 5vw, 5rem);
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  align-items: stretch;
+  gap: clamp(1.25rem, 3vw, 3rem);
   padding-block: clamp(2.75rem, 7vw, 6rem);
+}
+
+.header__intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 .header__title {
@@ -119,15 +125,21 @@ a { color: inherit; text-underline-offset: .25em; }
   font-size: clamp(1rem, 1.8vw, 1.25rem);
 }
 
+.header__image-frame {
+  position: relative;
+  min-width: 0;
+}
+
 .button {
   display: inline-flex;
   align-items: center;
   gap: 1rem;
   margin-top: 1.75rem;
-  padding: .8rem 1.2rem;
+  padding: .9rem 1.4rem;
   border-radius: 2rem;
   background: var(--lime);
   color: var(--forest);
+  font-size: 1.1rem;
   font-weight: 700;
   text-decoration: none;
   transition: background 0.2s ease, transform 0.2s ease;
@@ -139,9 +151,10 @@ a { color: inherit; text-underline-offset: .25em; }
 }
 
 .header__main-illustration {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  height: auto;
-  aspect-ratio: 3 / 2;
+  height: 100%;
   object-fit: cover;
   border-radius: 1.25rem;
   background: #254d38;
@@ -314,5 +327,8 @@ a { color: inherit; text-underline-offset: .25em; }
   }
 
   .header__title { font-size: clamp(2.7rem, 11vw, 5rem); }
+  .header__image-frame {
+    aspect-ratio: 3 / 2;
+  }
   .khan__book-container { grid-area: auto; justify-self: start; }
 }
